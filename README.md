@@ -14,6 +14,20 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Run `npm run lint` and `npm run build` from `frontend/` to check changes.
 
+## Deploy
+
+The deployable Next.js app and its npm lockfile are in `frontend/`. The booking page uses server-side rendering, so deploy through the host's Next.js build pipeline.
+
+### Netlify
+
+Import the Git repository and deploy the `main` branch. The root `netlify.toml` selects `frontend` as the base directory, `npm run build` as the build command, and `.next` as the publish directory relative to the base. Netlify's Next.js adapter handles the server-rendered routes.
+
+### Vercel
+
+Import the Git repository, set **Root Directory** to `frontend`, and select the **Next.js** framework preset. Use the default install, build, and output settings. Save the settings and redeploy if the project already exists.
+
+The site starts with its reservation enquiry flow when no booking provider environment variables are set.
+
 ## Connect the booking engine
 
 1. Copy `frontend/.env.example` to `frontend/.env.local`.
