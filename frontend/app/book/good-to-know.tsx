@@ -3,7 +3,7 @@ import { hotelPhoneHref, hotelPhoneLabel, hotelReservationEmail } from "../hotel
 
 export function GoodToKnow() {
   return (
-    <aside className="hotel-panel min-w-0 border border-[#d9cdb8] bg-[#f2ede2] p-5 sm:p-7" aria-labelledby="good-to-know-title">
+    <aside className="hotel-panel hotel-glass-panel min-w-0 p-5 sm:p-7" aria-labelledby="good-to-know-title">
       <h2 id="good-to-know-title" className="hotel-display text-3xl tracking-tight">Good to know</h2>
       <dl className="mt-4 grid grid-cols-2 gap-3 rounded-[var(--hotel-control-radius)] bg-[#fffdf7] p-4">
         <div>

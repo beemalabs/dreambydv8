@@ -73,7 +73,7 @@ export default async function BookingPage({ searchParams }: { searchParams: Prom
         </section>
 
         <div id="stay-details" className="hotel-shell grid scroll-mt-8 items-start gap-7 py-10 md:grid-cols-[1.18fr_0.82fr] md:gap-9 md:py-15">
-          <section className="hotel-panel min-w-0 border border-[#d9cdb8] bg-[#fffdf7] p-5 sm:p-8" aria-labelledby="stay-heading">
+          <section className="hotel-panel hotel-glass-panel min-w-0 p-5 sm:p-8" aria-labelledby="stay-heading">
             <h2 id="stay-heading" className="hotel-display text-4xl tracking-tight">Stay details</h2>
             {error && (
               <p role="alert" className="mt-4 border-l-2 border-[#a14c36] bg-[#f8e9df] px-4 py-3 text-sm text-[#732d20]">

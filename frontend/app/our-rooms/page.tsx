@@ -20,7 +20,7 @@ export default function RoomsPage() {
     <div className="hotel-home">
       <HotelHeader page="rooms" />
       <HotelMotion>
-        <section aria-labelledby="rooms-title" className="border-b border-[#d9cdb8] bg-[#eee9dd]">
+        <section aria-labelledby="rooms-title" className="hotel-page-intro">
           <div className="hotel-shell grid items-center gap-9 py-12 md:grid-cols-2 md:gap-12 md:py-17 lg:gap-20">
             <div>
               <p data-motion-enter="0" className="hotel-eyebrow mb-4">Dreams by DV8 · Surulere, Lagos</p>
@@ -81,7 +81,7 @@ export default function RoomsPage() {
           </RoomDepthGrid>
         </section>
 
-        <section aria-labelledby="booking-heading" className="border-t border-[#d9cdb8] bg-[#eee9dd]">
+        <section aria-labelledby="booking-heading" className="hotel-section-tint">
           <div data-motion-reveal="0" className="hotel-shell flex flex-wrap items-center justify-between gap-6 py-12 sm:py-16">
             <h2 id="booking-heading" className="hotel-display text-4xl leading-none tracking-tight sm:text-5xl">Plan your stay</h2>
             <Link href="/book" prefetch={false} className="hotel-button">

@@ -9,7 +9,7 @@ export function DesktopHotelNav({ links }: { links: HotelNavLink[] }) {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Main navigation" className="hotel-desktop-nav hidden items-center gap-5 text-sm md:flex lg:gap-9">
+    <nav aria-label="Main navigation" className="hotel-desktop-nav hidden items-center gap-0.5 text-sm md:flex">
       {links.map(({ href, label, current, submenu }) => submenu ? (
         <Popover.Root key={href}>
           <Popover.Trigger type="button" className="hotel-nav-disclosure" data-current={current || undefined}>

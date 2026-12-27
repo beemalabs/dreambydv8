@@ -16,7 +16,7 @@ export function HotelGuestReviews() {
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
         {reviews.map(({ quote, guest, date, month }, index) => (
-          <figure key={guest} data-motion-reveal={index} className="hotel-panel flex flex-col justify-between gap-4 border border-[#d9cdb8] bg-[#fffdf7] p-5 sm:p-7">
+          <figure key={guest} data-motion-reveal={index} className="hotel-panel hotel-glass-panel flex flex-col justify-between gap-4 p-5 sm:p-7">
             <blockquote className="hotel-display text-xl leading-relaxed sm:text-2xl">
               <p>&ldquo;{quote}&rdquo;</p>
             </blockquote>

@@ -48,7 +48,7 @@ export function StaySummary() {
   const party = formatStayGuests(saved.adults ?? defaultStay.adults, saved.children ?? defaultStay.children);
 
   return (
-    <aside aria-label="Your stay" className="hotel-panel mb-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border border-[#d9cdb8] bg-[#fffdf7] px-4 py-3 sm:px-5">
+    <aside aria-label="Your stay" className="hotel-panel hotel-glass-panel mb-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 sm:px-5">
       <div>
         <p className="text-sm font-semibold">Your stay</p>
         <p className="mt-1 text-sm leading-relaxed text-[#595750]">{[dates, party, room?.name].filter(Boolean).join(" · ")}</p>

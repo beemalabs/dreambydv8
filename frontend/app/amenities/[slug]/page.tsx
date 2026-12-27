@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: AmenityPageProps): Promise<Me
 export default async function AmenityPage({ params }: AmenityPageProps) {
   const { title, description, details, image } = await getAmenity(params);
   const contact = (
-    <section aria-labelledby="amenity-details" className="hotel-panel border border-[#d9cdb8] bg-[#fffdf7] p-5 sm:p-8">
+    <section aria-labelledby="amenity-details" className="hotel-panel hotel-glass-panel p-5 sm:p-8">
       <h2 id="amenity-details" className="hotel-display text-3xl tracking-tight sm:text-4xl">{details.heading}</h2>
       <p className="mt-4 max-w-lg leading-relaxed text-[#595750]">{details.description}</p>
       <a href={hotelPhoneHref} className="hotel-text-link mt-3">
@@ -42,7 +42,7 @@ export default async function AmenityPage({ params }: AmenityPageProps) {
     <div className="hotel-home">
       <HotelHeader page="amenity" />
       <HotelMotion>
-        <section className="border-b border-[#d9cdb8] bg-[#eee9dd]" aria-labelledby="amenity-title">
+        <section className="hotel-page-intro" aria-labelledby="amenity-title">
           <div className="hotel-shell hotel-feature py-10 md:py-16">
             <div>
               <Link href="/amenities" data-motion-enter="0" className="hotel-text-link mb-6">

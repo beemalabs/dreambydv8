@@ -24,7 +24,7 @@ export function HotelHeader({ page = "home" }: { page?: HotelPage }) {
     <>
       <a href="#main" className="hotel-skip">Skip to content</a>
       <header className="hotel-header">
-        <div className="hotel-shell flex min-h-20 items-center justify-between gap-2 sm:gap-4">
+        <div className="hotel-header-inner flex items-center justify-between gap-2 sm:gap-4">
           <Wordmark />
           <DesktopHotelNav links={links} />
           <MobileHotelNav links={links} />

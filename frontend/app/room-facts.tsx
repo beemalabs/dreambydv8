@@ -23,7 +23,7 @@ export function RoomFacts({ room }: { room: Room }) {
 
 export function RoomComparison() {
   return (
-    <details className="hotel-panel mb-7 border border-[#d9cdb8] bg-[#fffdf7]">
+    <details className="hotel-panel hotel-glass-panel mb-7">
       <summary className="hotel-compare-summary">
         Compare room types <span aria-hidden="true" />
       </summary>

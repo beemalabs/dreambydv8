@@ -25,7 +25,7 @@ export default function HomePage() {
           <Image src={venuePhotography.stardomTerrace.src} alt="" fill preload sizes="100vw" data-motion-image className="hotel-hero-image object-cover" />
           <HotelHeroFilm src="/hotel/film/dreams-by-dv8.mp4" credit="Hotel photography" />
           <div className="hotel-hero-shade absolute inset-0" />
-          <div className="hotel-shell relative w-full pt-17 pb-24 sm:pb-29">
+          <div className="hotel-shell relative w-full pt-12 pb-23 sm:pt-16 sm:pb-28">
             <p data-motion-enter="0" className="hotel-eyebrow mb-5">Boutique hotel · Surulere, Lagos</p>
             <h1 id="hero-title" data-motion-title className="hotel-display hotel-hero-title">
               <span>Stay above</span> <em>the city.</em>
@@ -63,7 +63,7 @@ export default function HomePage() {
           </figure>
         </section>
 
-        <section id="suites" className="bg-[#eee9dd]" aria-labelledby="suites-title">
+        <section id="suites" className="hotel-section-tint" aria-labelledby="suites-title">
           <div id="rooms" className="hotel-shell hotel-section">
             <div data-motion-reveal="0" className="mb-9 flex flex-wrap items-end justify-between gap-4 sm:mb-13">
               <h2 id="suites-title" className="hotel-display hotel-section-title">Rooms &amp; suites</h2>

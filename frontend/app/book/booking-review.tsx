@@ -54,7 +54,7 @@ export function BookingReview({
   ];
 
   return (
-    <aside className="hotel-panel order-first min-w-0 border border-[#d9cdb8] bg-[#f2ede2] p-5 sm:p-7 md:order-none" aria-labelledby="reservation-aside">
+    <aside className="hotel-panel hotel-glass-panel order-first min-w-0 p-5 sm:p-7 md:order-none" aria-labelledby="reservation-aside">
       <h2 id="reservation-aside" className="hotel-display text-3xl tracking-tight">Your selected stay</h2>
       <dl className="mt-4 divide-y divide-[#d9cdb8] border-y border-[#d9cdb8] text-sm">
         {details.map(({ label, value, edit }) => (

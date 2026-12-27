@@ -73,9 +73,9 @@ export default function StardomPage() {
           </div>
         </section>
 
-        <section id="visit-stardom" className="scroll-mt-6 border-y border-[#d9cdb8] bg-[#eee9dd]" aria-labelledby="visit-title">
+        <section id="visit-stardom" className="hotel-section-tint scroll-mt-6" aria-labelledby="visit-title">
           <div className="hotel-shell grid items-stretch gap-7 py-12 md:grid-cols-[1.15fr_0.85fr] md:gap-9 md:py-17">
-            <div data-motion-reveal="0" className="hotel-panel min-w-0 border border-[#d9cdb8] bg-[#fffdf7] p-5 sm:p-8">
+            <div data-motion-reveal="0" className="hotel-panel hotel-glass-panel min-w-0 p-5 sm:p-8">
               <h2 id="visit-title" className="hotel-display text-4xl leading-none tracking-tight sm:text-5xl">Opening hours</h2>
               <dl className="mt-6 divide-y divide-[#e5dbca] border-y border-[#e5dbca]">
                 {openingHours.map(({ days, hours }) => (
