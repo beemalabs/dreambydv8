@@ -27,8 +27,8 @@ export function HotelHeader({ page = "home" }: { page?: HotelPage }) {
         <div className="hotel-header-inner flex items-center justify-between gap-2 sm:gap-4">
           <Wordmark />
           <DesktopHotelNav links={links} />
+          <Link href={page === "booking" ? "#stay-details" : "/book"} prefetch={false} className="hotel-button hotel-button-small ml-auto md:ml-0">Book Now</Link>
           <MobileHotelNav links={links} />
-          <Link href={page === "booking" ? "#stay-details" : "/book"} prefetch={false} className="hotel-button hotel-button-small">Book Now</Link>
         </div>
       </header>
     </>

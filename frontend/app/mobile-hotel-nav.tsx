@@ -40,7 +40,7 @@ export function MobileHotelNav({ links }: { links: HotelNavLink[] }) {
   }, [open]);
 
   return (
-    <div ref={menu} className="ml-auto md:hidden">
+    <div ref={menu} className="md:hidden">
       <button
         type="button"
         ref={trigger}
